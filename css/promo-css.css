@@ -123,6 +123,10 @@
 .button-light-right-bottom { right: -35px; bottom: 5px; transform: rotate(40deg) }
 
 @keyframes lightBlink {
-    0%,100% { opacity: 1; scale: 1 }
-    50% { opacity: .25; scale: .8 }
+    0%,100% { opacity: 1; }
+    50% { opacity: .25; }
 }
+
+
+#howtoredeem .btn-play{filter:invert(2);}
+#howtoredeem {color:#fff;}
